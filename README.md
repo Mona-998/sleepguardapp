@@ -116,6 +116,3 @@ Open http://localhost:3000.
 | Breathing-rate data | Not yet collected from a real device — the dashboard reflects this honestly rather than faking it |
 | Password reset email | Logs the reset link to the server console rather than sending a real email (no email provider wired up yet) |
 
-## Author
-
-Built by [Your Name] — [Linked
